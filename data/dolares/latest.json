@@ -1,50 +1,50 @@
 [
   {
     "oficial": {
-      "compra": 1580.0,
-      "venta": 1630.0,
+      "compra": 1590.0,
+      "venta": 1640.0,
       "fuente": "bna.com.ar"
     },
     "blue": {
-      "compra": 1675.0,
-      "venta": 1695.0,
-      "variacion": 0.0,
-      "fecha_actualizacion": "30/11/2026 - 18:55",
+      "compra": 1645.0,
+      "venta": 1665.0,
+      "variacion": -1.77,
+      "fecha_actualizacion": "01/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "mayorista": {
-      "compra": 1601.0,
-      "venta": 1610.0,
-      "variacion": 0.31,
-      "fecha_actualizacion": "30/11/2026 - 16:13",
+      "compra": 1608.0,
+      "venta": 1617.0,
+      "variacion": 0.43,
+      "fecha_actualizacion": "01/12/2026 - 15:27",
       "fuente": "ambito.com"
     },
     "bolsa": {
-      "compra": 1656.65,
-      "venta": 1656.65,
-      "variacion": -0.02,
-      "fecha_actualizacion": "30/11/2026 - 19:55",
+      "compra": 1657.79,
+      "venta": 1657.79,
+      "variacion": 0.1,
+      "fecha_actualizacion": "01/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "contadoconliqui": {
-      "compra": 1754.87,
-      "venta": 1754.87,
-      "variacion": 0.02,
-      "fecha_actualizacion": "30/11/2026 - 19:55",
+      "compra": 1751.89,
+      "venta": 1751.89,
+      "variacion": -0.2,
+      "fecha_actualizacion": "01/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "cripto": {
-      "compra": 1741.44,
-      "venta": 1741.44,
-      "variacion": -0.09,
-      "fecha_actualizacion": "30/11/2026 - 22:50",
+      "compra": 1737.05,
+      "venta": 1737.05,
+      "variacion": -0.04,
+      "fecha_actualizacion": "02/12/2026 - 07:40",
       "fuente": "ambito.com"
     },
     "tarjeta": {
-      "compra": 1580.0,
-      "venta": 2119.0,
-      "variacion": 0.31,
-      "fecha_actualizacion": "30/11/2026 - 18:55",
+      "compra": 1590.0,
+      "venta": 2132.0,
+      "variacion": 0.61,
+      "fecha_actualizacion": "01/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "_meta": {
