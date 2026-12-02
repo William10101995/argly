@@ -1,0 +1,529 @@
+{
+  "fuente": "AIC - Autoridad Interjurisdiccional de Cuencas",
+  "url_fuente": "https://www.aic.gob.ar/sitio/estaciones",
+  "nota_metodologica": "La AIC no publica el mapeo estación->río. Fue reconstruido manualmente cruzando las páginas oficiales de Embalses y Caudales Programados de la AIC más fuentes geográficas públicas. Ver el campo 'confianza' de cada estación. Los campos sin medición figuran como 'sin dato registrado'. Cada estación conserva además 'mediciones_originales' con las etiquetas y valores tal cual los reporta la AIC, por si su nomenclatura de sensor no coincide con los campos estándar.",
+  "rios": {
+    "limay": [
+      {
+        "nombre": "Nahuel Huapi",
+        "tipo": "lago_origen",
+        "confianza": "alta",
+        "estacion_id": 24,
+        "altura_rio_m": 4.77,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 281.0,
+        "temperatura_maxima_c": 15.82,
+        "temperatura_minima_c": 5.26,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 82.0,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 4.77
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 281.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 82.0
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 5.26
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 15.82
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Villa Llanquín",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 27,
+        "altura_rio_m": 2.97,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 276.0,
+        "temperatura_maxima_c": 11.42,
+        "temperatura_minima_c": 5.08,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 89.17,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.97
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 276.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 89.17
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 5.08
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 11.42
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Corralito",
+        "tipo": "rio",
+        "confianza": "media",
+        "estacion_id": 32,
+        "altura_rio_m": 1.0,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 2.0,
+        "temperatura_maxima_c": 20.05,
+        "temperatura_minima_c": 6.84,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 54.83,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 1.0
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 2.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 54.83
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 6.84
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 20.05
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Pichi Picún Leufú",
+        "tipo": "dique",
+        "confianza": "alta",
+        "estacion_id": 26,
+        "altura_rio_m": 1.06,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 771.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 1.06
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 771.0
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Las Perlas",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 25,
+        "altura_rio_m": 2.88,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 466.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.88
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 466.0
+          }
+        ],
+        "fecha_actualizacion": "01/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Paseo de la Costa (Neuquén Capital)",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 107,
+        "altura_rio_m": 0.86,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 0.86
+          },
+          {
+            "etiqueta_original": "Humedad Relativa",
+            "valor": 51.77
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Presión Atmosférica",
+            "valor": 1027.43
+          },
+          {
+            "etiqueta_original": "Radiacion Solar",
+            "valor": 61.44
+          },
+          {
+            "etiqueta_original": "Temperatura",
+            "valor": 12.15
+          },
+          {
+            "etiqueta_original": "Dirección Viento",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Viento Velocidad Máxima",
+            "valor": 1.2
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      }
+    ],
+    "neuquen": [
+      {
+        "nombre": "Chos Malal",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 33,
+        "altura_rio_m": 2.1,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 470.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.1
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 470.0
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Andacollo (Puente)",
+        "tipo": "rio",
+        "confianza": "media",
+        "estacion_id": 34,
+        "altura_rio_m": 2.66,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 224.0,
+        "temperatura_maxima_c": 16.5,
+        "temperatura_minima_c": 12.22,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 55.62,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.66
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 224.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 55.62
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 12.22
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 16.5
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Rahueco",
+        "tipo": "rio",
+        "confianza": "media",
+        "estacion_id": 35,
+        "altura_rio_m": 2.02,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 298.0,
+        "temperatura_maxima_c": 23.4,
+        "temperatura_minima_c": 16.18,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 36.71,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.02
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 298.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 36.71
+          },
+          {
+            "etiqueta_original": "Precipitación Diaria",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 16.18
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 23.4
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Balsa Huitrín",
+        "tipo": "rio",
+        "confianza": "media",
+        "estacion_id": 36,
+        "altura_rio_m": 1.3,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 429.0,
+        "temperatura_maxima_c": 26.74,
+        "temperatura_minima_c": 18.29,
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": 36.71,
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 1.3
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 429.0
+          },
+          {
+            "etiqueta_original": "Humedad Relativa Media Diaria",
+            "valor": 36.71
+          },
+          {
+            "etiqueta_original": "Lluvia diaria corregida",
+            "valor": "----"
+          },
+          {
+            "etiqueta_original": "Temperatura Mínima Diaria",
+            "valor": 18.29
+          },
+          {
+            "etiqueta_original": "Temperatura Máxima Diaria",
+            "valor": 26.74
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Compensador El Chañar",
+        "tipo": "dique",
+        "confianza": "alta",
+        "estacion_id": 37,
+        "altura_rio_m": 1.93,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 429.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 1.93
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 429.0
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Portezuelo Grande",
+        "tipo": "dique",
+        "confianza": "alta",
+        "estacion_id": 126,
+        "altura_rio_m": 0.54,
+        "temperatura_media_c": 18.66,
+        "caudal_m3s": 16.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Hidrometrica del rio",
+            "valor": 0.54
+          },
+          {
+            "etiqueta_original": "Caudal Calculado curvaHQ",
+            "valor": 16.0
+          },
+          {
+            "etiqueta_original": "Temperatura media intervalo",
+            "valor": 18.66
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Cipolletti Toma",
+        "tipo": "toma_riego",
+        "confianza": "media",
+        "estacion_id": 41,
+        "altura_rio_m": 1.61,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 299.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 1.61
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 299.0
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Canal Principal",
+        "tipo": "canal_riego",
+        "confianza": "media",
+        "estacion_id": 109,
+        "altura_rio_m": 2.16,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "altura hidrometro medida con sensor (presión o flotante)",
+            "valor": 2.16
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      }
+    ],
+    "negro": [
+      {
+        "nombre": "Allen",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 22,
+        "altura_rio_m": 2.39,
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": 788.0,
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": 2.39
+          },
+          {
+            "etiqueta_original": "Caudal Medio Diario",
+            "valor": 788.0
+          }
+        ],
+        "fecha_actualizacion": "02/12/2026",
+        "estado_estacion": "operativa"
+      },
+      {
+        "nombre": "Choele Choel (Bocatoma)",
+        "tipo": "rio",
+        "confianza": "alta",
+        "estacion_id": 21,
+        "altura_rio_m": "sin dato registrado",
+        "temperatura_media_c": "sin dato registrado",
+        "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
+        "humedad_relativa_pct": "sin dato registrado",
+        "mediciones_originales": [
+          {
+            "etiqueta_original": "Altura Río/Lago",
+            "valor": "----"
+          }
+        ],
+        "fecha_actualizacion": "sin dato registrado",
+        "estado_estacion": "fuera_de_linea"
+      }
+    ]
+  }
+}
