@@ -6,45 +6,45 @@
       "fuente": "bna.com.ar"
     },
     "blue": {
-      "compra": 1655.0,
-      "venta": 1675.0,
-      "variacion": 0.3,
-      "fecha_actualizacion": "03/12/2026 - 11:55",
+      "compra": 1645.0,
+      "venta": 1665.0,
+      "variacion": -0.3,
+      "fecha_actualizacion": "03/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "mayorista": {
-      "compra": 1610.0,
-      "venta": 1619.0,
-      "variacion": 0.25,
-      "fecha_actualizacion": "03/12/2026 - 10:53",
+      "compra": 1609.0,
+      "venta": 1618.0,
+      "variacion": 0.19,
+      "fecha_actualizacion": "03/12/2026 - 15:33",
       "fuente": "ambito.com"
     },
     "bolsa": {
-      "compra": 1658.21,
-      "venta": 1658.21,
-      "variacion": -0.1,
-      "fecha_actualizacion": "03/12/2026 - 11:55",
+      "compra": 1657.1,
+      "venta": 1657.1,
+      "variacion": -0.17,
+      "fecha_actualizacion": "03/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "contadoconliqui": {
-      "compra": 1751.05,
-      "venta": 1751.05,
-      "variacion": -0.5,
-      "fecha_actualizacion": "03/12/2026 - 11:55",
+      "compra": 1741.67,
+      "venta": 1741.67,
+      "variacion": -1.0,
+      "fecha_actualizacion": "03/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "cripto": {
-      "compra": 1747.16,
-      "venta": 1747.16,
-      "variacion": 0.06,
-      "fecha_actualizacion": "03/12/2026 - 11:55",
+      "compra": 1749.55,
+      "venta": 1749.55,
+      "variacion": 0.0,
+      "fecha_actualizacion": "04/12/2026 - 05:40",
       "fuente": "ambito.com"
     },
     "tarjeta": {
       "compra": 1595.0,
       "venta": 2138.5,
       "variacion": 0.3,
-      "fecha_actualizacion": "03/12/2026 - 11:55",
+      "fecha_actualizacion": "03/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "_meta": {
