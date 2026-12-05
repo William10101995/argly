@@ -1,7 +1,7 @@
 [
   {
     "source": "prefectura_naval_argentina",
-    "updated_at": "2026-12-04T22:40:59.290945+00:00",
+    "updated_at": "2026-12-05T22:26:10.369255+00:00",
     "rios": [
       {
         "nombre": "IGUAZU",
@@ -9,54 +9,54 @@
         "puertos": [
           {
             "nombre": "CAXIA (BRASIL)",
-            "altura_m": 22.06,
-            "variacion_m": 0.0,
+            "altura_m": 5.45,
+            "variacion_m": -16.61,
             "periodo": "24",
-            "estado": "estac",
-            "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "09:00"
           },
           {
             "nombre": "REPRESA CAPANEMA (BRASIL)",
-            "altura_m": 31.31,
-            "variacion_m": -1.33,
+            "altura_m": 24.31,
+            "variacion_m": -7.0,
             "periodo": "24",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "09:00"
           },
           {
             "nombre": "ANDRESITO",
-            "altura_m": 2.3,
-            "variacion_m": 0.6,
+            "altura_m": 1.5,
+            "variacion_m": -0.8,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "IGUAZU",
-            "altura_m": 20.8,
-            "variacion_m": -0.3,
+            "altura_m": 20.9,
+            "variacion_m": 0.1,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
         "resumen": {
           "puertos_total": 4,
           "crece": 1,
-          "baja": 2,
-          "estac": 1,
+          "baja": 3,
+          "estac": 0,
           "s/e": 0,
-          "altura_promedio_m": 19.12,
-          "altura_max_m": 31.31,
-          "altura_min_m": 2.3
+          "altura_promedio_m": 13.04,
+          "altura_max_m": 24.31,
+          "altura_min_m": 1.5
         }
       },
       {
@@ -65,143 +65,143 @@
         "puertos": [
           {
             "nombre": "GUAYRA (BRASIL)",
-            "altura_m": 143.51,
-            "variacion_m": 7.2,
+            "altura_m": 146.63,
+            "variacion_m": 3.12,
             "periodo": "24",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "09:00"
           },
           {
             "nombre": "REPRESA ITAIPU (BRASIL)",
-            "altura_m": 159.3,
-            "variacion_m": 0.38,
+            "altura_m": 147.42,
+            "variacion_m": -11.88,
             "periodo": "24",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "09:00"
           },
           {
             "nombre": "LIBERTAD",
-            "altura_m": 20.4,
-            "variacion_m": -0.1,
+            "altura_m": 20.3,
+            "variacion_m": -0.3,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "ELDORADO",
-            "altura_m": 15.45,
-            "variacion_m": -0.1,
+            "altura_m": 15.3,
+            "variacion_m": -0.05,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "LIBERTADOR",
-            "altura_m": 12.14,
-            "variacion_m": -0.03,
+            "altura_m": 12.0,
+            "variacion_m": 0.0,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "estac",
+            "estado_raw": "ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "PUERTO MANI",
-            "altura_m": 6.11,
-            "variacion_m": -0.34,
+            "altura_m": 5.87,
+            "variacion_m": -0.35,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SANTA ANA",
-            "altura_m": 8.57,
-            "variacion_m": -0.33,
+            "altura_m": 8.48,
+            "variacion_m": -0.09,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "00:00"
+            "fecha": "2026-12-05",
+            "hora": "12:00"
           },
           {
             "nombre": "POSADAS",
-            "altura_m": 10.19,
-            "variacion_m": -0.02,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "ITUZAINGO",
-            "altura_m": 2.53,
-            "variacion_m": -0.15,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "ITA IBATE",
-            "altura_m": 5.12,
-            "variacion_m": -0.2,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "ITATI",
-            "altura_m": 6.82,
-            "variacion_m": -0.02,
-            "periodo": "6",
-            "estado": "s/e",
-            "estado_raw": "ALERTA BAJA",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
-          },
-          {
-            "nombre": "PASO DE LA PATRIA",
-            "altura_m": 6.52,
-            "variacion_m": 0.0,
-            "periodo": "4",
-            "estado": "s/e",
-            "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
-          },
-          {
-            "nombre": "CORRIENTES",
-            "altura_m": 6.37,
+            "altura_m": 10.2,
             "variacion_m": 0.01,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
+            "hora": "00:00"
+          },
+          {
+            "nombre": "ITUZAINGO",
+            "altura_m": 2.43,
+            "variacion_m": -0.07,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "ITA IBATE",
+            "altura_m": 4.9,
+            "variacion_m": -0.1,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "ITATI",
+            "altura_m": 6.79,
+            "variacion_m": -0.02,
+            "periodo": "6",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "PASO DE LA PATRIA",
+            "altura_m": 6.46,
+            "variacion_m": -0.03,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "CORRIENTES",
+            "altura_m": 6.33,
+            "variacion_m": -0.03,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "BARRANQUERAS",
-            "altura_m": 6.26,
+            "altura_m": 6.23,
             "variacion_m": 0.0,
             "periodo": "2",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
+            "fecha": "2026-12-05",
+            "hora": "16:00"
           },
           {
             "nombre": "EMPEDRADO",
@@ -210,7 +210,7 @@
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
@@ -220,17 +220,17 @@
             "periodo": "12",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "GOYA",
-            "altura_m": 5.45,
+            "altura_m": 5.48,
             "variacion_m": 0.0,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
@@ -240,87 +240,87 @@
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
+            "fecha": "2026-12-05",
+            "hora": "18:00"
           },
           {
             "nombre": "ESQUINA",
             "altura_m": 5.12,
-            "variacion_m": 0.01,
-            "periodo": "6",
-            "estado": "s/e",
-            "estado_raw": "ALERTA CRECE",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
-          },
-          {
-            "nombre": "LA PAZ",
-            "altura_m": 5.87,
             "variacion_m": 0.0,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "LA PAZ",
+            "altura_m": 5.86,
+            "variacion_m": -0.01,
+            "periodo": "6",
+            "estado": "s/e",
+            "estado_raw": "ALERTA BAJA",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
             "nombre": "SANTA ELENA",
             "altura_m": 5.76,
-            "variacion_m": 0.0,
+            "variacion_m": -0.01,
             "periodo": "12",
-            "estado": "estac",
-            "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "HERNANDARIAS",
-            "altura_m": 5.61,
+            "altura_m": 5.59,
             "variacion_m": 0.0,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
             "nombre": "PARANA",
-            "altura_m": 5.2,
+            "altura_m": 5.17,
             "variacion_m": -0.01,
             "periodo": "3",
             "estado": "s/e",
             "estado_raw": "EVACUACION BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
             "nombre": "SANTA FE",
-            "altura_m": 5.39,
-            "variacion_m": -0.01,
+            "altura_m": 5.35,
+            "variacion_m": -0.03,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA BAJA",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
+            "fecha": "2026-12-05",
+            "hora": "12:00"
           },
           {
             "nombre": "DIAMANTE",
-            "altura_m": 5.58,
+            "altura_m": 5.55,
             "variacion_m": 0.0,
             "periodo": "3",
             "estado": "s/e",
             "estado_raw": "EVACUACION ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
             "nombre": "VICTORIA",
-            "altura_m": 5.36,
-            "variacion_m": -0.01,
+            "altura_m": 5.34,
+            "variacion_m": 0.0,
             "periodo": "3",
             "estado": "s/e",
-            "estado_raw": "EVACUACION BAJA",
-            "fecha": "2026-12-04",
+            "estado_raw": "EVACUACION ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
@@ -330,37 +330,37 @@
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
+            "fecha": "2026-12-05",
+            "hora": "12:00"
           },
           {
             "nombre": "ROSARIO",
             "altura_m": 4.94,
-            "variacion_m": 0.02,
+            "variacion_m": 0.0,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "estac",
+            "estado_raw": "ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "VILLA CONSTITUCION",
-            "altura_m": 4.11,
+            "altura_m": 4.1,
             "variacion_m": 0.0,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SAN NICOLAS",
-            "altura_m": 3.83,
+            "altura_m": 3.84,
             "variacion_m": 0.01,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
@@ -370,19 +370,19 @@
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
         "resumen": {
           "puertos_total": 31,
-          "crece": 7,
-          "baja": 8,
-          "estac": 2,
-          "s/e": 14,
-          "altura_promedio_m": 16.03,
-          "altura_max_m": 159.3,
-          "altura_min_m": 2.53
+          "crece": 5,
+          "baja": 11,
+          "estac": 3,
+          "s/e": 12,
+          "altura_promedio_m": 15.71,
+          "altura_max_m": 147.42,
+          "altura_min_m": 2.43
         }
       },
       {
@@ -391,12 +391,12 @@
         "puertos": [
           {
             "nombre": "SAN JAVIER (SANTA FE)",
-            "altura_m": 6.94,
-            "variacion_m": 0.0,
+            "altura_m": 6.87,
+            "variacion_m": -0.02,
             "periodo": "3",
             "estado": "s/e",
-            "estado_raw": "EVACUACION ESTAC.",
-            "fecha": "2026-12-04",
+            "estado_raw": "EVACUACION BAJA",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           }
         ],
@@ -406,165 +406,165 @@
           "baja": 0,
           "estac": 0,
           "s/e": 1,
-          "altura_promedio_m": 6.94,
-          "altura_max_m": 6.94,
-          "altura_min_m": 6.94
+          "altura_promedio_m": 6.87,
+          "altura_max_m": 6.87,
+          "altura_min_m": 6.87
         }
       },
       {
         "nombre": "DELTA PARANA",
-        "estado_general": "baja",
+        "estado_general": "crece",
         "puertos": [
           {
             "nombre": "SAN PEDRO",
-            "altura_m": 2.91,
-            "variacion_m": -0.02,
+            "altura_m": 2.87,
+            "variacion_m": 0.02,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "BARADERO",
-            "altura_m": 2.61,
-            "variacion_m": 0.03,
-            "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "ZARATE",
-            "altura_m": 1.38,
-            "variacion_m": -0.11,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "CAMPANA",
-            "altura_m": 0.9,
-            "variacion_m": -0.1,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "ESCOBAR",
-            "altura_m": 0.8,
-            "variacion_m": -0.7,
-            "periodo": "24",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "CANAL NUEVO",
-            "altura_m": 2.52,
-            "variacion_m": -0.12,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "GUAZUCITO",
-            "altura_m": 1.7,
-            "variacion_m": -0.05,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "MARTIN GARCIA",
-            "altura_m": 1.15,
-            "variacion_m": null,
-            "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "TIGRE",
-            "altura_m": 0.8,
-            "variacion_m": -0.1,
-            "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
-          },
-          {
-            "nombre": "DIQUE LUJAN",
-            "altura_m": 1.1,
+            "altura_m": 2.6,
             "variacion_m": 0.0,
             "periodo": "12",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "ZARATE",
+            "altura_m": 1.4,
+            "variacion_m": 0.19,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "CAMPANA",
+            "altura_m": 1.0,
+            "variacion_m": 0.3,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "ESCOBAR",
+            "altura_m": 0.9,
+            "variacion_m": 0.2,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "CANAL NUEVO",
+            "altura_m": 2.24,
+            "variacion_m": -0.12,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "GUAZUCITO",
+            "altura_m": 1.65,
+            "variacion_m": 0.15,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "MARTIN GARCIA",
+            "altura_m": 1.24,
+            "variacion_m": 0.2,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "TIGRE",
+            "altura_m": 1.0,
+            "variacion_m": 0.4,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
+          },
+          {
+            "nombre": "DIQUE LUJAN",
+            "altura_m": 1.0,
+            "variacion_m": 0.5,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "CHANA MINI",
             "altura_m": 2.0,
-            "variacion_m": -0.1,
+            "variacion_m": 0.3,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SAN FERNANDO",
-            "altura_m": 0.6,
-            "variacion_m": -0.2,
+            "altura_m": 0.9,
+            "variacion_m": 0.3,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SAN ISIDRO",
             "altura_m": 0.9,
-            "variacion_m": 0.1,
+            "variacion_m": 0.2,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "OLIVOS",
-            "altura_m": 0.6,
-            "variacion_m": -0.3,
+            "altura_m": 0.9,
+            "variacion_m": 0.1,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
         "resumen": {
           "puertos_total": 14,
-          "crece": 3,
-          "baja": 10,
+          "crece": 12,
+          "baja": 1,
           "estac": 1,
           "s/e": 0,
-          "altura_promedio_m": 1.43,
-          "altura_max_m": 2.91,
-          "altura_min_m": 0.6
+          "altura_promedio_m": 1.47,
+          "altura_max_m": 2.87,
+          "altura_min_m": 0.9
         }
       },
       {
@@ -573,12 +573,12 @@
         "puertos": [
           {
             "nombre": "PUERTO RUIZ",
-            "altura_m": 3.8,
+            "altura_m": 3.86,
             "variacion_m": 0.0,
             "periodo": "12",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
@@ -588,35 +588,35 @@
           "baja": 0,
           "estac": 1,
           "s/e": 0,
-          "altura_promedio_m": 3.8,
-          "altura_max_m": 3.8,
-          "altura_min_m": 3.8
+          "altura_promedio_m": 3.86,
+          "altura_max_m": 3.86,
+          "altura_min_m": 3.86
         }
       },
       {
         "nombre": "IBICUY",
-        "estado_general": "baja",
+        "estado_general": "crece",
         "puertos": [
           {
             "nombre": "IBICUY",
-            "altura_m": 1.8,
-            "variacion_m": -0.05,
+            "altura_m": 1.7,
+            "variacion_m": 0.05,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
         "resumen": {
           "puertos_total": 1,
-          "crece": 0,
-          "baja": 1,
+          "crece": 1,
+          "baja": 0,
           "estac": 0,
           "s/e": 0,
-          "altura_promedio_m": 1.8,
-          "altura_max_m": 1.8,
-          "altura_min_m": 1.8
+          "altura_promedio_m": 1.7,
+          "altura_max_m": 1.7,
+          "altura_min_m": 1.7
         }
       },
       {
@@ -630,7 +630,7 @@
             "periodo": "12",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
@@ -651,12 +651,12 @@
         "puertos": [
           {
             "nombre": "PILCOMAYO",
-            "altura_m": 5.39,
-            "variacion_m": 0.04,
+            "altura_m": 5.59,
+            "variacion_m": 0.06,
             "periodo": "6",
             "estado": "s/e",
             "estado_raw": "ALERTA CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "18:00"
           },
           {
@@ -666,59 +666,59 @@
             "periodo": "12",
             "estado": "s/e",
             "estado_raw": "S/E.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "FORMOSA",
-            "altura_m": 5.65,
-            "variacion_m": 0.07,
+            "altura_m": 5.79,
+            "variacion_m": 0.06,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "BERMEJO",
-            "altura_m": 5.44,
-            "variacion_m": 0.08,
+            "altura_m": 5.52,
+            "variacion_m": 0.06,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "LAS PALMAS",
             "altura_m": 6.31,
-            "variacion_m": 0.03,
+            "variacion_m": 0.0,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "estac",
+            "estado_raw": "ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "ISLA DEL CERRITO",
             "altura_m": null,
             "variacion_m": null,
-            "periodo": "2",
+            "periodo": "5",
             "estado": "s/e",
             "estado_raw": "S/E.",
-            "fecha": "2026-12-04",
-            "hora": "18:00"
+            "fecha": "2026-12-05",
+            "hora": "16:00"
           }
         ],
         "resumen": {
           "puertos_total": 6,
-          "crece": 3,
+          "crece": 2,
           "baja": 0,
-          "estac": 0,
+          "estac": 1,
           "s/e": 3,
-          "altura_promedio_m": 5.7,
+          "altura_promedio_m": 5.8,
           "altura_max_m": 6.31,
-          "altura_min_m": 5.39
+          "altura_min_m": 5.52
         }
       },
       {
@@ -727,22 +727,22 @@
         "puertos": [
           {
             "nombre": "EL SOBERBIO",
-            "altura_m": 2.9,
-            "variacion_m": -0.23,
+            "altura_m": 3.25,
+            "variacion_m": -0.1,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "ALBA POSSE",
-            "altura_m": 3.9,
-            "variacion_m": -0.2,
+            "altura_m": 4.05,
+            "variacion_m": 0.25,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
@@ -752,177 +752,177 @@
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "00:00"
+            "fecha": "2026-12-05",
+            "hora": "12:00"
           },
           {
             "nombre": "SAN JAVIER",
-            "altura_m": 3.03,
-            "variacion_m": 0.03,
+            "altura_m": 2.9,
+            "variacion_m": -0.16,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "PUERTO CONCEPCION",
             "altura_m": 3.6,
             "variacion_m": 0.0,
-            "periodo": "12",
+            "periodo": "24",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "00:00"
           },
           {
             "nombre": "GARRUCHOS",
-            "altura_m": 4.64,
-            "variacion_m": -0.26,
+            "altura_m": 4.3,
+            "variacion_m": -0.1,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SANTO TOME",
-            "altura_m": 6.33,
-            "variacion_m": -0.24,
+            "altura_m": 5.73,
+            "variacion_m": -0.4,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "ALVEAR",
-            "altura_m": 7.13,
-            "variacion_m": -0.35,
+            "altura_m": 6.48,
+            "variacion_m": -0.44,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "LA CRUZ",
-            "altura_m": 7.16,
-            "variacion_m": -0.24,
+            "altura_m": 6.38,
+            "variacion_m": -0.3,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "YAPEYU",
-            "altura_m": 6.82,
-            "variacion_m": -0.33,
+            "altura_m": 6.06,
+            "variacion_m": -0.46,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "PASO DE LOS LIBRES",
-            "altura_m": 6.77,
-            "variacion_m": -0.32,
+            "altura_m": 6.05,
+            "variacion_m": -0.36,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "BOMPLAND",
-            "altura_m": null,
+            "altura_m": 5.85,
             "variacion_m": null,
             "periodo": "12",
-            "estado": "s/e",
-            "estado_raw": "S/E.",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "MONTE CASEROS",
-            "altura_m": 5.46,
-            "variacion_m": -0.17,
+            "altura_m": 5.06,
+            "variacion_m": -0.21,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "MOCORETA",
-            "altura_m": 9.32,
-            "variacion_m": 0.06,
-            "periodo": "13",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
-            "hora": "13:00"
+            "altura_m": 9.34,
+            "variacion_m": -0.02,
+            "periodo": "12",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
+            "hora": "12:00"
           },
           {
             "nombre": "FEDERACION",
-            "altura_m": 3.07,
-            "variacion_m": 0.1,
+            "altura_m": 3.1,
+            "variacion_m": -0.02,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "FEDERACION EMBALSE",
-            "altura_m": 35.32,
-            "variacion_m": 0.09,
+            "altura_m": 35.35,
+            "variacion_m": -0.02,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SALTO GRANDE ARRIBA",
-            "altura_m": 35.24,
-            "variacion_m": 0.11,
+            "altura_m": 35.28,
+            "variacion_m": 0.02,
             "periodo": "12",
             "estado": "crece",
             "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SALTO GRANDE ABAJO",
-            "altura_m": 11.17,
-            "variacion_m": 0.01,
+            "altura_m": 11.21,
+            "variacion_m": -0.01,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "CONCORDIA",
-            "altura_m": 8.06,
-            "variacion_m": -0.06,
+            "altura_m": 8.14,
+            "variacion_m": -0.02,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "YERUA",
-            "altura_m": 7.72,
-            "variacion_m": -0.12,
+            "altura_m": 7.84,
+            "variacion_m": 0.0,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "estac",
+            "estado_raw": "ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
@@ -932,59 +932,59 @@
             "periodo": "12",
             "estado": "estac",
             "estado_raw": "ESTAC.",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "COLON",
-            "altura_m": 5.11,
-            "variacion_m": 0.09,
+            "altura_m": 5.05,
+            "variacion_m": 0.0,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "estac",
+            "estado_raw": "ESTAC.",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "CONCEPCION DEL URUGUAY",
-            "altura_m": 4.02,
-            "variacion_m": 0.02,
+            "altura_m": 3.92,
+            "variacion_m": -0.04,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "CAMPICHUELO",
-            "altura_m": 3.22,
-            "variacion_m": 0.02,
+            "altura_m": 3.12,
+            "variacion_m": -0.04,
             "periodo": "12",
-            "estado": "crece",
-            "estado_raw": "CRECE",
-            "fecha": "2026-12-04",
+            "estado": "baja",
+            "estado_raw": "BAJA",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "PARANACITO",
-            "altura_m": 2.2,
-            "variacion_m": -0.11,
-            "periodo": "6",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "altura_m": 1.95,
+            "variacion_m": 0.03,
+            "periodo": "12",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
         "resumen": {
           "puertos_total": 25,
-          "crece": 9,
-          "baja": 13,
-          "estac": 2,
-          "s/e": 1,
-          "altura_promedio_m": 7.99,
-          "altura_max_m": 35.32,
-          "altura_min_m": 2.2
+          "crece": 4,
+          "baja": 17,
+          "estac": 4,
+          "s/e": 0,
+          "altura_promedio_m": 7.74,
+          "altura_max_m": 35.35,
+          "altura_min_m": 1.95
         }
       },
       {
@@ -993,22 +993,22 @@
         "puertos": [
           {
             "nombre": "GUALEGUAYCHU",
-            "altura_m": 2.54,
-            "variacion_m": -0.26,
+            "altura_m": 2.3,
+            "variacion_m": -0.24,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "BOCA GUALEGUAYCHU",
-            "altura_m": 2.42,
-            "variacion_m": -0.26,
+            "altura_m": 2.26,
+            "variacion_m": -0.16,
             "periodo": "12",
             "estado": "baja",
             "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           }
         ],
@@ -1018,75 +1018,75 @@
           "baja": 2,
           "estac": 0,
           "s/e": 0,
-          "altura_promedio_m": 2.48,
-          "altura_max_m": 2.54,
-          "altura_min_m": 2.42
+          "altura_promedio_m": 2.28,
+          "altura_max_m": 2.3,
+          "altura_min_m": 2.26
         }
       },
       {
         "nombre": "DE LA PLATA",
-        "estado_general": "baja",
+        "estado_general": "crece",
         "puertos": [
           {
             "nombre": "BUENOS AIRES",
-            "altura_m": 0.47,
-            "variacion_m": -0.59,
+            "altura_m": 0.99,
+            "variacion_m": 0.52,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "00:00"
           },
           {
             "nombre": "LA PLATA",
-            "altura_m": 0.5,
-            "variacion_m": -1.0,
+            "altura_m": 1.45,
+            "variacion_m": 0.95,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "00:00"
           },
           {
             "nombre": "BRAGA",
-            "altura_m": 0.6,
-            "variacion_m": -0.2,
+            "altura_m": 0.8,
+            "variacion_m": 0.3,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
             "hora": "12:00"
           },
           {
             "nombre": "SANTA TERESITA",
-            "altura_m": null,
+            "altura_m": 0.0,
             "variacion_m": null,
             "periodo": "12",
-            "estado": "s/e",
-            "estado_raw": "S/E.",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "00:00"
           },
           {
             "nombre": "ATALAYA",
-            "altura_m": 0.74,
-            "variacion_m": -0.86,
+            "altura_m": 1.63,
+            "variacion_m": 0.89,
             "periodo": "12",
-            "estado": "baja",
-            "estado_raw": "BAJA",
-            "fecha": "2026-12-04",
-            "hora": "12:00"
+            "estado": "crece",
+            "estado_raw": "CRECE",
+            "fecha": "2026-12-05",
+            "hora": "00:00"
           }
         ],
         "resumen": {
           "puertos_total": 5,
-          "crece": 0,
-          "baja": 4,
+          "crece": 5,
+          "baja": 0,
           "estac": 0,
-          "s/e": 1,
-          "altura_promedio_m": 0.58,
-          "altura_max_m": 0.74,
-          "altura_min_m": 0.47
+          "s/e": 0,
+          "altura_promedio_m": 0.97,
+          "altura_max_m": 1.63,
+          "altura_min_m": 0.0
         }
       }
     ]
