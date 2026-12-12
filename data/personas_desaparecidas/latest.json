@@ -1,26 +1,25 @@
 {
   "fuente": "SIFEBU - Ministerio de Seguridad de la Nación",
   "url_fuente": "https://www.argentina.gob.ar/seguridad/personasextraviadas",
-  "total": 221,
+  "total": 222,
   "resumen_por_anio": {
     "1990": 1,
     "1997": 1,
     "2002": 1,
     "2003": 1,
-    "2004": 1,
     "2005": 3,
     "2006": 2,
     "2007": 1,
     "2008": 4,
     "2009": 5,
     "2010": 3,
-    "2011": 7,
+    "2011": 6,
     "2012": 9,
     "2013": 6,
-    "2014": 18,
+    "2014": 19,
     "2015": 8,
-    "2016": 10,
-    "2017": 8,
+    "2016": 9,
+    "2017": 7,
     "2018": 17,
     "2019": 7,
     "2020": 6,
@@ -28,9 +27,9 @@
     "2022": 10,
     "2023": 8,
     "2024": 10,
-    "2025": 13,
-    "2026": 28,
-    "sin_fecha": 20
+    "2025": 14,
+    "2026": 27,
+    "sin_fecha": 24
   },
   "por_anio": {
     "1990": [
@@ -87,20 +86,6 @@
         },
         "descripcion": "Fecha de desaparición: 02/10/2003 Edad al momento de su ausencia: 26 años Lugar de desaparición: Comodoro Rivadavia.",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2025/12/foto-millacura-1.jpg"
-      }
-    ],
-    "2004": [
-      {
-        "nombre": "Axel Alejandro Gonzalez",
-        "slug": "gonzalez-9",
-        "url": "https://www.argentina.gob.ar/persona-buscada/gonzalez-9",
-        "fecha_desaparicion": "2004-07-09",
-        "recompensa": {
-          "tiene_recompensa": true,
-          "monto": "$10.000.000"
-        },
-        "descripcion": "Axel Alejandro GONZALEZ, nacido el 9 de julio de 2004, con último domicilio conocido en barrio Takay, localidad de Puerto Tirol, provincia del Chaco, de contextura física delgada, 1.70 mts. de altura, cabellos con rulos de color negro, tatuaje en su brazo derecho con el nombre “LAUTARO”. Fue visto por última vez el 17 de mayo de 2026, aproximadamente a las 02:00 horas, en el barrio Anunciación de la localidad de Fontana, provincia del Chaco, al momento de su desaparición vestía pantalón buzo tipo acetato de color negro, medias del club Boca Juniors, ojotas de color blanco y una campera inflable de color negro.",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/05/gonzalez-axel-alejandro.jpg"
       }
     ],
     "2005": [
@@ -355,18 +340,6 @@
         },
         "descripcion": "Desaparecida desde el 8 de julio de 2011. Fue vista por última vez en la provincia de Salta. Búsqueda de paradero.",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2022/07/maria_del_carmen_cash_buscar_2022-02.jpg"
-      },
-      {
-        "nombre": "Paula Perassi",
-        "slug": "perassi",
-        "url": "https://www.argentina.gob.ar/persona-buscada/perassi",
-        "fecha_desaparicion": "2011-09-18",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "34 años al momento de su ausencia (18/09/2011). San Lorenzo, provincia de Santa Fé. Descargá el afiche",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/paula-perassi.jpg"
       },
       {
         "nombre": "Daniel Francisco Solano",
@@ -759,6 +732,18 @@
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/sorondo-roberto.jpg"
       },
       {
+        "nombre": "Irma Ángela Etchegaray",
+        "slug": "etchegaray",
+        "url": "https://www.argentina.gob.ar/persona-buscada/etchegaray",
+        "fecha_desaparicion": "2014-08-15",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 15/08/2014 Edad al momento de su ausencia: 62 años Lugar de desaparición: Tigre, Buenos Aires",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/etchegaray_irma_angela.png"
+      },
+      {
         "nombre": "Roque Abel Ortiz",
         "slug": "ortiz",
         "url": "https://www.argentina.gob.ar/persona-buscada/ortiz",
@@ -991,18 +976,6 @@
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/Emmanuel-bonnefon.jpg"
       },
       {
-        "nombre": "Ángel Damián Leal de Brito",
-        "slug": "leal-de-brito",
-        "url": "https://www.argentina.gob.ar/persona-buscada/leal-de-brito",
-        "fecha_desaparicion": "2016-10-29",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "20 años al momento de su ausencia (29/10/2016). Florencio Varela – Pcia. de Bs. As.",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/anngel-Damian_leal-de-brito.jpg"
-      },
-      {
         "nombre": "José Rodolfo Sotelo",
         "slug": "sotelo-0",
         "url": "https://www.argentina.gob.ar/persona-buscada/sotelo-0",
@@ -1087,18 +1060,6 @@
         },
         "descripcion": "17 años al momento de su ausencia (01/09/2017), Villa Celina, Provincia de Buenos Aires.",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/maydana-quispe-ingrid-liz.png"
-      },
-      {
-        "nombre": "Mariano González Schwindt",
-        "slug": "gonzalez-schwindt",
-        "url": "https://www.argentina.gob.ar/persona-buscada/gonzalez-schwindt",
-        "fecha_desaparicion": "2017-12-06",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "26 años al momento de su ausencia (06/12/2017). La Plata, provincia de Buenos Aires.",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/gonzalez_schwindt_mariano.jpg"
       },
       {
         "nombre": "Ezequiel Franco Mesa Toledo",
@@ -2101,16 +2062,28 @@
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2025/12/tamara_torrez_0.png"
       },
       {
+        "nombre": "Delicia Mamani Mamani",
+        "slug": "mamani-mamani",
+        "url": "https://www.argentina.gob.ar/persona-buscada/mamani-mamani",
+        "fecha_desaparicion": "2025-11-21",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 21/11/2025 Edad al momento de su ausencia: 27 años Lugar de desaparición: Punta de Agua, Malagueño, Córdoba.",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/mamani_mamani_desaparecida.png"
+      },
+      {
         "nombre": "Jose Encina Gonzalez",
         "slug": "encina-gonzalez-0",
         "url": "https://www.argentina.gob.ar/persona-buscada/encina-gonzalez-0",
         "fecha_desaparicion": "2025-12-17",
         "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
+          "tiene_recompensa": true,
+          "monto": "$5.000.000"
         },
         "descripcion": "Fecha de desaparición: 17/12/2025 Edad al momento de su ausencia: 79 años Lugar de desaparición: Moreno, Buenos Aires",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/01/jose-encina-gonzales.jpg"
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/10/encina_gonzalez_jose_0.png"
       },
       {
         "nombre": "Julio Ernesto Chirino",
@@ -2271,18 +2244,6 @@
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/02/paredes-miranda_antonio.jpg"
       },
       {
-        "nombre": "Kevin Alan Hernandez",
-        "slug": "hernandez-0",
-        "url": "https://www.argentina.gob.ar/persona-buscada/hernandez-0",
-        "fecha_desaparicion": "2026-02-22",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "Fecha de desaparición: 22/02/2026 Edad al momento de su ausencia: 26 años Lugar de desaparición: Lamarque, Provincia de Río Negro",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/03/kevin-alan-hernandez.jpg"
-      },
-      {
         "nombre": "Agustín Ezequiel López",
         "slug": "lopez-8",
         "url": "https://www.argentina.gob.ar/persona-buscada/lopez-8",
@@ -2293,18 +2254,6 @@
         },
         "descripcion": "Fecha de desaparición: 25/02/2026 Edad al momento de su ausencia: 28 años Lugar de desaparición: Salto, Provincia de Buenos Aires",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/03/lopez-agustin-ezequiel.jpg"
-      },
-      {
-        "nombre": "Esteban Gabriel Trejo",
-        "slug": "trejo",
-        "url": "https://www.argentina.gob.ar/persona-buscada/trejo",
-        "fecha_desaparicion": "2026-02-28",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "Fecha de desaparición: 28/02/2026 Edad al momento de su ausencia: 27 años Lugar de desaparición: Sierra Grande, Provincia de Río Negro",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/03/trejo-esteban.jpeg"
       },
       {
         "nombre": "Thiago Yutiel Paez",
@@ -2353,18 +2302,6 @@
         },
         "descripcion": "Fecha de desaparición: 14/04/2026 Edad al momento de su ausencia: 16 años Lugar de desaparición: Córdoba, Córdoba.",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/04/jacqueline-a-arganaraz-q.jpg"
-      },
-      {
-        "nombre": "Camila Elisabeth Farray Sanchez",
-        "slug": "farray-sanchez",
-        "url": "https://www.argentina.gob.ar/persona-buscada/farray-sanchez",
-        "fecha_desaparicion": "2026-04-28",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "Fecha de desaparición: 28/04/2026 Edad al momento de su ausencia: 15 años Lugar de desaparición: Ciudad Autónoma de Buenos Aires",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/05/camila-e-farray-sanchez.jpg"
       },
       {
         "nombre": "Zoe Bianca Fernandez",
@@ -2463,30 +2400,6 @@
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/07/coca_leila_luciana.jpeg"
       },
       {
-        "nombre": "Tatiana Belén Carballo",
-        "slug": "carballo",
-        "url": "https://www.argentina.gob.ar/persona-buscada/carballo",
-        "fecha_desaparicion": "2026-07-25",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "Fecha de desaparición: 25/07/2026 Edad al momento de su ausencia: 14 años Lugar de desaparición: Isidro Casanova, La Matanza, Pcia. de Buenos Aires",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/08/tatiana-belen-carballo.jpg"
-      },
-      {
-        "nombre": "Maira Romina Cabrera",
-        "slug": "cabrera-2",
-        "url": "https://www.argentina.gob.ar/persona-buscada/cabrera-2",
-        "fecha_desaparicion": "2026-08-10",
-        "recompensa": {
-          "tiene_recompensa": false,
-          "monto": null
-        },
-        "descripcion": "Fecha de desaparición: 10/08/2026 Edad al momento de su ausencia: 27 años Lugar de desaparición: Casa de Piedra, Pcia. de Catamarca",
-        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/08/cabrera_maira.jpeg"
-      },
-      {
         "nombre": "Claudia Itatí  García",
         "slug": "garcia-6",
         "url": "https://www.argentina.gob.ar/persona-buscada/garcia-6",
@@ -2497,10 +2410,70 @@
         },
         "descripcion": "Fecha de desaparición: 14/08/2026 Edad al momento de su ausencia: 54 años Lugar de desaparición: Pilar, Buenos Aires",
         "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/09/garcia_claudia_itati.png"
+      },
+      {
+        "nombre": "Rodrigo Adrian Martinez",
+        "slug": "martinez-6",
+        "url": "https://www.argentina.gob.ar/persona-buscada/martinez-6",
+        "fecha_desaparicion": "2026-08-16",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 16/08/2026 Edad al momento de su ausencia: 46 años Lugar de desaparición: Rio Cuarto, Barrio Banda Norte Córdoba.",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/desaparecido_martinez_1.jpg"
+      },
+      {
+        "nombre": "Olga del Valle Zalazar",
+        "slug": "zalazar-0",
+        "url": "https://www.argentina.gob.ar/persona-buscada/zalazar-0",
+        "fecha_desaparicion": "2026-08-24",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 24/08/2026 Edad al momento de su ausencia: 78 años Lugar de desaparición: Fernández, Santiago del Estero",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/zalazar_olga_del_valle.jpeg"
+      },
+      {
+        "nombre": "Oreste Merlos",
+        "slug": "merlos",
+        "url": "https://www.argentina.gob.ar/persona-buscada/merlos",
+        "fecha_desaparicion": "2026-10-08",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 08/10/2026 Edad al momento de su ausencia: 53 años Lugar de desaparición: San Miguel, Buenos Aires",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/merlos_oreste.jpeg"
+      },
+      {
+        "nombre": "Valeria Teresa Ávalos",
+        "slug": "avalos-0",
+        "url": "https://www.argentina.gob.ar/persona-buscada/avalos-0",
+        "fecha_desaparicion": "2026-10-13",
+        "recompensa": {
+          "tiene_recompensa": false,
+          "monto": null
+        },
+        "descripcion": "Fecha de desaparición: 13/10/2026 Edad al momento de su ausencia: 32 años Lugar de desaparición: Villa Gobernador Gálvez, Santa Fe",
+        "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/avalos_valeria.png"
       }
     ]
   },
   "sin_fecha": [
+    {
+      "nombre": "José Antonio Luvelo",
+      "slug": "luvelo",
+      "url": "https://www.argentina.gob.ar/persona-buscada/luvelo",
+      "fecha_desaparicion": null,
+      "recompensa": {
+        "tiene_recompensa": false,
+        "monto": null
+      },
+      "descripcion": "92 años al momento de su ausencia (01/2026) Vicente López, Buenos Aires",
+      "foto_url": "https://www.argentina.gob.ar/sites/default/files/2026/11/sifebujoseluvelo.png.jpeg"
+    },
     {
       "nombre": "Ramona Nicolasa Mercado",
       "slug": "mercado",
@@ -2586,6 +2559,18 @@
       "foto_url": "https://www.argentina.gob.ar/sites/default/files/joursin_victorio.jpg"
     },
     {
+      "nombre": "Mariano González Schwindt",
+      "slug": "gonzalez-schwindt",
+      "url": "https://www.argentina.gob.ar/persona-buscada/gonzalez-schwindt",
+      "fecha_desaparicion": null,
+      "recompensa": {
+        "tiene_recompensa": false,
+        "monto": null
+      },
+      "descripcion": null,
+      "foto_url": null
+    },
+    {
       "nombre": "Juan Romero",
       "slug": "romero-4",
       "url": "https://www.argentina.gob.ar/persona-buscada/romero-4",
@@ -2618,7 +2603,7 @@
         "tiene_recompensa": true,
         "monto": "$3.000.000"
       },
-      "descripcion": "DNI: 45.485.584; Fecha de Nacimiento: 18 de febrero de 2004; Nacionalidad: Boliviana. Vista por última vez el 18 de septiembre de 2018. Ultimo domicilio sito en Pasaje La Guarida S/N, Localidad de La Paz, Depto. San Javier, Provincia de Córdoba. 14 años al momento de su ausencia.",
+      "descripcion": "DNI: 45.485.584; fecha de Nacimiento: 18 de febrero de 2004; nacionalidad: argentina. Vista por última vez el 18 de septiembre de 2018. Ultimo domicilio sito en Pasaje La Guarida S/N, Localidad de La Paz, Depto. San Javier, Provincia de Córdoba. 14 años al momento de su ausencia.",
       "foto_url": "https://www.argentina.gob.ar/sites/default/files/geronimo-polijo-delia.jpg"
     },
     {
@@ -2666,8 +2651,20 @@
         "tiene_recompensa": false,
         "monto": null
       },
-      "descripcion": "74 años al momento de su ausencia (abril de 2017). Mar del Plata, provincia de Buenos Aires.",
-      "foto_url": "https://www.argentina.gob.ar/sites/default/files/hilario-jose-patrignani_0.jpg"
+      "descripcion": null,
+      "foto_url": null
+    },
+    {
+      "nombre": "Ángel Damián Leal de Brito",
+      "slug": "leal-de-brito",
+      "url": "https://www.argentina.gob.ar/persona-buscada/leal-de-brito",
+      "fecha_desaparicion": null,
+      "recompensa": {
+        "tiene_recompensa": false,
+        "monto": null
+      },
+      "descripcion": null,
+      "foto_url": null
     },
     {
       "nombre": "Erika Soledad Del Valle Peralta",
@@ -2692,6 +2689,18 @@
       },
       "descripcion": "36 años al momento de su ausencia (octubre 2012). Necochea, provincia de Buenos Aires. Descargá el afiche",
       "foto_url": "https://www.argentina.gob.ar/sites/default/files/sonia-guerrero.jpg"
+    },
+    {
+      "nombre": "Paula Perassi",
+      "slug": "perassi",
+      "url": "https://www.argentina.gob.ar/persona-buscada/perassi",
+      "fecha_desaparicion": null,
+      "recompensa": {
+        "tiene_recompensa": false,
+        "monto": null
+      },
+      "descripcion": null,
+      "foto_url": null
     },
     {
       "nombre": "Carlos Alberto Arancibia",
