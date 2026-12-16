@@ -1,50 +1,50 @@
 {
-  "periodo": "2026-10",
-  "fecha_publicacion": "2026-11-12",
+  "periodo": "2026-11",
+  "fecha_publicacion": "2026-12-15",
   "fuente": "INDEC - Dirección Nacional de Estadísticas de Precios",
   "cba": {
-    "variacion_mensual": 3.1,
-    "variacion_acumulada_anio": 29.1,
-    "variacion_interanual": 39.9,
-    "adulto_equivalente": 246362.93,
+    "variacion_mensual": -0.5,
+    "variacion_acumulada_anio": 28.5,
+    "variacion_interanual": 33.8,
+    "adulto_equivalente": 245193.09,
     "hogares": {
       "hogar_1": {
         "integrantes": 3,
         "descripcion": "Mujer de 35 años, hijo de 18 años y madre de 61 años",
-        "valor": 606052.81
+        "valor": 603175.0
       },
       "hogar_2": {
         "integrantes": 4,
         "descripcion": "Varón de 35 años, mujer de 31 años, hijo de 6 años e hija de 8 años",
-        "valor": 761261.45
+        "valor": 757646.65
       },
       "hogar_3": {
         "integrantes": 5,
         "descripcion": "Varón y mujer de 30 años con hijos de 1, 3 y 5 años",
-        "valor": 800679.52
+        "valor": 796877.54
       }
     }
   },
   "cbt": {
-    "variacion_mensual": 3.5,
-    "variacion_acumulada_anio": 29.1,
-    "variacion_interanual": 39.2,
-    "adulto_equivalente": 546925.7,
+    "variacion_mensual": 0.4,
+    "variacion_acumulada_anio": 29.7,
+    "variacion_interanual": 35.0,
+    "adulto_equivalente": 549232.52,
     "hogares": {
       "hogar_1": {
         "integrantes": 3,
         "descripcion": "Mujer de 35 años, hijo de 18 años y madre de 61 años",
-        "valor": 1345437.22
+        "valor": 1351112.0
       },
       "hogar_2": {
         "integrantes": 4,
         "descripcion": "Varón de 35 años, mujer de 31 años, hijo de 6 años e hija de 8 años",
-        "valor": 1690000.41
+        "valor": 1697128.49
       },
       "hogar_3": {
         "integrantes": 5,
         "descripcion": "Varón y mujer de 30 años con hijos de 1, 3 y 5 años",
-        "valor": 1777508.52
+        "valor": 1785005.69
       }
     }
   }
