@@ -1,50 +1,50 @@
 [
   {
     "oficial": {
-      "compra": 1600.0,
-      "venta": 1650.0,
+      "compra": 1595.0,
+      "venta": 1645.0,
       "fuente": "bna.com.ar"
     },
     "blue": {
-      "compra": 1685.0,
-      "venta": 1705.0,
-      "variacion": 0.29,
-      "fecha_actualizacion": "15/12/2026 - 18:55",
+      "compra": 1680.0,
+      "venta": 1700.0,
+      "variacion": -0.29,
+      "fecha_actualizacion": "16/12/2026 - 17:55",
       "fuente": "ambito.com"
     },
     "mayorista": {
-      "compra": 1616.0,
-      "venta": 1625.0,
-      "variacion": -0.25,
-      "fecha_actualizacion": "15/12/2026 - 15:29",
+      "compra": 1609.0,
+      "venta": 1618.0,
+      "variacion": -0.43,
+      "fecha_actualizacion": "16/12/2026 - 15:36",
       "fuente": "ambito.com"
     },
     "bolsa": {
-      "compra": 1662.81,
-      "venta": 1662.81,
-      "variacion": -0.2,
-      "fecha_actualizacion": "15/12/2026 - 19:55",
+      "compra": 1649.81,
+      "venta": 1649.81,
+      "variacion": -0.8,
+      "fecha_actualizacion": "16/12/2026 - 17:55",
       "fuente": "ambito.com"
     },
     "contadoconliqui": {
-      "compra": 1766.26,
-      "venta": 1766.26,
-      "variacion": -0.73,
-      "fecha_actualizacion": "15/12/2026 - 19:55",
+      "compra": 1749.1,
+      "venta": 1749.1,
+      "variacion": -0.97,
+      "fecha_actualizacion": "16/12/2026 - 17:55",
       "fuente": "ambito.com"
     },
     "cripto": {
-      "compra": 1758.18,
-      "venta": 1758.18,
-      "variacion": -0.02,
-      "fecha_actualizacion": "16/12/2026 - 02:50",
+      "compra": 1745.33,
+      "venta": 1745.33,
+      "variacion": 0.13,
+      "fecha_actualizacion": "16/12/2026 - 17:55",
       "fuente": "ambito.com"
     },
     "tarjeta": {
-      "compra": 1600.0,
-      "venta": 2145.0,
+      "compra": 1595.0,
+      "venta": 2138.5,
       "variacion": -0.3,
-      "fecha_actualizacion": "15/12/2026 - 18:55",
+      "fecha_actualizacion": "16/12/2026 - 17:55",
       "fuente": "ambito.com"
     },
     "_meta": {
