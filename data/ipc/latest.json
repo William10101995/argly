@@ -1,10 +1,10 @@
 [
   {
-    "indice_ipc": 2.2,
-    "mes": 10,
-    "nombre_mes": "octubre",
+    "indice_ipc": 1.5,
+    "mes": 11,
+    "nombre_mes": "noviembre",
     "anio": 2026,
-    "fecha_publicacion": "12/11/2026",
-    "fecha_proximo_informe": "15/12/2026"
+    "fecha_publicacion": "15/12/2026",
+    "fecha_proximo_informe": "14/01/2027"
   }
 ]
