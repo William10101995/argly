@@ -1,0 +1,59 @@
+[
+  {
+    "oficial": {
+      "compra": 1605.0,
+      "venta": 1655.0,
+      "fuente": "bna.com.ar"
+    },
+    "blue": {
+      "compra": 1695.0,
+      "venta": 1705.0,
+      "variacion": 0.89,
+      "fecha_actualizacion": "21/12/2026 - 17:55",
+      "fuente": "ambito.com"
+    },
+    "mayorista": {
+      "compra": 1619.0,
+      "venta": 1628.0,
+      "variacion": 0.18,
+      "fecha_actualizacion": "21/12/2026 - 15:15",
+      "fuente": "ambito.com"
+    },
+    "bolsa": {
+      "compra": 1670.95,
+      "venta": 1670.95,
+      "variacion": 0.5,
+      "fecha_actualizacion": "21/12/2026 - 17:55",
+      "fuente": "ambito.com"
+    },
+    "contadoconliqui": {
+      "compra": 1758.61,
+      "venta": 1758.61,
+      "variacion": 0.1,
+      "fecha_actualizacion": "21/12/2026 - 18:00",
+      "fuente": "ambito.com"
+    },
+    "cripto": {
+      "compra": 1754.37,
+      "venta": 1754.37,
+      "variacion": -0.01,
+      "fecha_actualizacion": "21/12/2026 - 18:00",
+      "fuente": "ambito.com"
+    },
+    "tarjeta": {
+      "compra": 1605.0,
+      "venta": 2151.5,
+      "variacion": 0.3,
+      "fecha_actualizacion": "21/12/2026 - 18:00",
+      "fuente": "ambito.com"
+    },
+    "_meta": {
+      "fuentes_consultadas": [
+        "ambito",
+        "dolarhoy",
+        "bna"
+      ],
+      "fuentes_fallidas": []
+    }
+  }
+]
