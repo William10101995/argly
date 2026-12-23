@@ -9,7 +9,7 @@
       "compra": 1685.0,
       "venta": 1705.0,
       "variacion": 0.0,
-      "fecha_actualizacion": "23/12/2026 - 15:55",
+      "fecha_actualizacion": "23/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "mayorista": {
@@ -20,31 +20,31 @@
       "fuente": "ambito.com"
     },
     "bolsa": {
-      "compra": 1661.35,
-      "venta": 1661.35,
+      "compra": 1660.4,
+      "venta": 1660.4,
       "variacion": -0.2,
-      "fecha_actualizacion": "23/12/2026 - 15:55",
+      "fecha_actualizacion": "23/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "contadoconliqui": {
-      "compra": 1755.56,
-      "venta": 1755.56,
-      "variacion": -0.1,
-      "fecha_actualizacion": "23/12/2026 - 15:55",
+      "compra": 1762.15,
+      "venta": 1762.15,
+      "variacion": 0.3,
+      "fecha_actualizacion": "23/12/2026 - 19:55",
       "fuente": "ambito.com"
     },
     "cripto": {
-      "compra": 1748.86,
-      "venta": 1748.86,
-      "variacion": 0.03,
-      "fecha_actualizacion": "23/12/2026 - 15:55",
+      "compra": 1749.47,
+      "venta": 1749.47,
+      "variacion": 0.0,
+      "fecha_actualizacion": "23/12/2026 - 20:40",
       "fuente": "ambito.com"
     },
     "tarjeta": {
       "compra": 1605.0,
       "venta": 2151.5,
       "variacion": 0.0,
-      "fecha_actualizacion": "23/12/2026 - 15:55",
+      "fecha_actualizacion": "23/12/2026 - 18:55",
       "fuente": "ambito.com"
     },
     "_meta": {
