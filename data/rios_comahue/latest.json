@@ -9,25 +9,25 @@
         "tipo": "lago_origen",
         "confianza": "alta",
         "estacion_id": 24,
-        "precipitacion_mm": 0.0,
-        "temperatura_minima_c": 6.49,
-        "temperatura_maxima_c": 16.0,
-        "altura_rio_m": 4.42,
-        "humedad_relativa_pct": 72.82,
+        "altura_rio_m": 4.43,
+        "temperatura_minima_c": 7.72,
+        "humedad_relativa_pct": 71.92,
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 225.0,
+        "precipitacion_mm": 0.0,
+        "caudal_m3s": 227.0,
+        "temperatura_maxima_c": 15.47,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 4.42
+            "valor": 4.43
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 225.0
+            "valor": 227.0
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 72.82
+            "valor": 71.92
           },
           {
             "etiqueta_original": "Precipitación Diaria",
@@ -35,14 +35,14 @@
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 6.49
+            "valor": 7.72
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 16.0
+            "valor": 15.47
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -50,25 +50,25 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 27,
-        "precipitacion_mm": 0.0,
-        "temperatura_minima_c": 5.61,
-        "temperatura_maxima_c": 17.06,
-        "altura_rio_m": 2.72,
-        "humedad_relativa_pct": 58.61,
+        "altura_rio_m": 2.74,
+        "temperatura_minima_c": 5.43,
+        "humedad_relativa_pct": 56.65,
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 222.0,
+        "precipitacion_mm": 0.0,
+        "caudal_m3s": 225.0,
+        "temperatura_maxima_c": 16.88,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 2.72
+            "valor": 2.74
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 222.0
+            "valor": 225.0
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 58.61
+            "valor": 56.65
           },
           {
             "etiqueta_original": "Precipitación Diaria",
@@ -76,14 +76,14 @@
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 5.61
+            "valor": 5.43
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 17.06
+            "valor": 16.88
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -91,17 +91,17 @@
         "tipo": "rio",
         "confianza": "media",
         "estacion_id": 32,
-        "precipitacion_mm": 0.0,
-        "temperatura_minima_c": 6.14,
-        "temperatura_maxima_c": 18.99,
-        "altura_rio_m": 0.91,
-        "humedad_relativa_pct": 74.95,
+        "altura_rio_m": 0.92,
+        "temperatura_minima_c": 4.2,
+        "humedad_relativa_pct": 71.88,
         "temperatura_media_c": "sin dato registrado",
+        "precipitacion_mm": 0.0,
         "caudal_m3s": 1.0,
+        "temperatura_maxima_c": 19.17,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 0.91
+            "valor": 0.92
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
@@ -109,7 +109,7 @@
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 74.95
+            "valor": 71.88
           },
           {
             "etiqueta_original": "Precipitación Diaria",
@@ -117,14 +117,14 @@
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 6.14
+            "valor": 4.2
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 18.99
+            "valor": 19.17
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -132,24 +132,24 @@
         "tipo": "dique",
         "confianza": "alta",
         "estacion_id": 26,
-        "precipitacion_mm": "sin dato registrado",
+        "altura_rio_m": 1.1,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 1.02,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 463.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 262.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 1.02
+            "valor": 1.1
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 463.0
+            "valor": 262.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -157,13 +157,13 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 25,
-        "precipitacion_mm": "sin dato registrado",
-        "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
         "altura_rio_m": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
         "caudal_m3s": 0.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
@@ -174,7 +174,7 @@
             "valor": 0.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -182,21 +182,21 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 107,
-        "precipitacion_mm": 0.0,
+        "altura_rio_m": 0.49,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 0.52,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
+        "precipitacion_mm": 0.0,
         "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 0.52
+            "valor": 0.49
           },
           {
             "etiqueta_original": "Humedad Relativa",
-            "valor": 22.9
+            "valor": 28.37
           },
           {
             "etiqueta_original": "Precipitación Diaria",
@@ -204,15 +204,15 @@
           },
           {
             "etiqueta_original": "Presión Atmosférica",
-            "valor": 1005.28
+            "valor": 1012.82
           },
           {
             "etiqueta_original": "Radiacion Solar",
-            "valor": 777.39
+            "valor": 614.99
           },
           {
             "etiqueta_original": "Temperatura",
-            "valor": 26.15
+            "valor": 26.23
           },
           {
             "etiqueta_original": "Dirección Viento",
@@ -220,10 +220,10 @@
           },
           {
             "etiqueta_original": "Viento Velocidad Máxima",
-            "valor": 6.7
+            "valor": 4.45
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       }
     ],
@@ -233,24 +233,24 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 33,
-        "precipitacion_mm": "sin dato registrado",
+        "altura_rio_m": 1.66,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 1.73,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 226.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 232.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 1.73
+            "valor": 1.66
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 226.0
+            "valor": 232.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -258,40 +258,40 @@
         "tipo": "rio",
         "confianza": "media",
         "estacion_id": 34,
-        "precipitacion_mm": 2.0,
-        "temperatura_minima_c": 8.07,
-        "temperatura_maxima_c": 22.61,
-        "altura_rio_m": 2.08,
-        "humedad_relativa_pct": 52.08,
+        "altura_rio_m": 2.04,
+        "temperatura_minima_c": 10.51,
+        "humedad_relativa_pct": 52.71,
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 115.0,
+        "precipitacion_mm": 5.0,
+        "caudal_m3s": 109.0,
+        "temperatura_maxima_c": 18.09,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 2.08
+            "valor": 2.04
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 115.0
+            "valor": 109.0
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 52.08
+            "valor": 52.71
           },
           {
             "etiqueta_original": "Precipitación Diaria",
-            "valor": 2.0
+            "valor": 5.0
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 8.07
+            "valor": 10.51
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 22.61
+            "valor": 18.09
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -299,25 +299,25 @@
         "tipo": "rio",
         "confianza": "media",
         "estacion_id": 35,
-        "precipitacion_mm": 0.0,
-        "temperatura_minima_c": 9.31,
-        "temperatura_maxima_c": 24.28,
-        "altura_rio_m": 1.36,
-        "humedad_relativa_pct": 41.23,
+        "altura_rio_m": 1.2,
+        "temperatura_minima_c": 13.18,
+        "humedad_relativa_pct": 37.82,
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 186.0,
+        "precipitacion_mm": 0.0,
+        "caudal_m3s": 178.0,
+        "temperatura_maxima_c": 20.75,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 1.36
+            "valor": 1.2
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 186.0
+            "valor": 178.0
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 41.23
+            "valor": 37.82
           },
           {
             "etiqueta_original": "Precipitación Diaria",
@@ -325,14 +325,14 @@
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 9.31
+            "valor": 13.18
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 24.28
+            "valor": 20.75
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -340,40 +340,40 @@
         "tipo": "rio",
         "confianza": "media",
         "estacion_id": 36,
-        "precipitacion_mm": "sin dato registrado",
-        "temperatura_minima_c": 11.95,
-        "temperatura_maxima_c": 26.74,
-        "altura_rio_m": 0.98,
-        "humedad_relativa_pct": 41.13,
+        "altura_rio_m": 0.87,
+        "temperatura_minima_c": 16.35,
+        "humedad_relativa_pct": 38.25,
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 237.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 262.0,
+        "temperatura_maxima_c": 22.87,
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 0.98
+            "valor": 0.87
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 237.0
+            "valor": 262.0
           },
           {
             "etiqueta_original": "Humedad Relativa Media Diaria",
-            "valor": 41.13
+            "valor": 38.25
           },
           {
             "etiqueta_original": "Lluvia diaria corregida",
-            "valor": 0.77
+            "valor": 0.76
           },
           {
             "etiqueta_original": "Temperatura Mínima Diaria",
-            "valor": 11.95
+            "valor": 16.35
           },
           {
             "etiqueta_original": "Temperatura Máxima Diaria",
-            "valor": 26.74
+            "valor": 22.87
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -381,24 +381,24 @@
         "tipo": "dique",
         "confianza": "alta",
         "estacion_id": 37,
-        "precipitacion_mm": "sin dato registrado",
+        "altura_rio_m": 1.85,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 1.83,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 407.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 393.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 1.83
+            "valor": 1.85
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 407.0
+            "valor": 393.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -406,13 +406,13 @@
         "tipo": "dique",
         "confianza": "alta",
         "estacion_id": 126,
-        "precipitacion_mm": "sin dato registrado",
-        "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
         "altura_rio_m": 0.55,
+        "temperatura_minima_c": "sin dato registrado",
         "humedad_relativa_pct": "sin dato registrado",
-        "temperatura_media_c": 18.48,
+        "temperatura_media_c": 18.21,
+        "precipitacion_mm": "sin dato registrado",
         "caudal_m3s": 17.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Hidrometrica del rio",
@@ -424,10 +424,10 @@
           },
           {
             "etiqueta_original": "Temperatura media intervalo",
-            "valor": 18.48
+            "valor": 18.21
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -435,13 +435,13 @@
         "tipo": "toma_riego",
         "confianza": "media",
         "estacion_id": 41,
-        "precipitacion_mm": "sin dato registrado",
-        "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
         "altura_rio_m": 1.52,
+        "temperatura_minima_c": "sin dato registrado",
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 292.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 268.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
@@ -449,10 +449,10 @@
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 292.0
+            "valor": 268.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -460,20 +460,20 @@
         "tipo": "canal_riego",
         "confianza": "media",
         "estacion_id": 109,
-        "precipitacion_mm": "sin dato registrado",
+        "altura_rio_m": 2.24,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 2.19,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
         "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "altura hidrometro medida con sensor (presión o flotante)",
-            "valor": 2.19
+            "valor": 2.24
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       }
     ],
@@ -483,24 +483,24 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 22,
-        "precipitacion_mm": "sin dato registrado",
+        "altura_rio_m": 2.12,
         "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
-        "altura_rio_m": 2.13,
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
-        "caudal_m3s": 729.0,
+        "precipitacion_mm": "sin dato registrado",
+        "caudal_m3s": 658.0,
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
-            "valor": 2.13
+            "valor": 2.12
           },
           {
             "etiqueta_original": "Caudal Medio Diario",
-            "valor": 729.0
+            "valor": 658.0
           }
         ],
-        "fecha_actualizacion": "25/12/2026",
+        "fecha_actualizacion": "26/12/2026",
         "estado_estacion": "operativa"
       },
       {
@@ -508,13 +508,13 @@
         "tipo": "rio",
         "confianza": "alta",
         "estacion_id": 21,
-        "precipitacion_mm": "sin dato registrado",
-        "temperatura_minima_c": "sin dato registrado",
-        "temperatura_maxima_c": "sin dato registrado",
         "altura_rio_m": "sin dato registrado",
+        "temperatura_minima_c": "sin dato registrado",
         "humedad_relativa_pct": "sin dato registrado",
         "temperatura_media_c": "sin dato registrado",
+        "precipitacion_mm": "sin dato registrado",
         "caudal_m3s": "sin dato registrado",
+        "temperatura_maxima_c": "sin dato registrado",
         "mediciones_originales": [
           {
             "etiqueta_original": "Altura Río/Lago",
